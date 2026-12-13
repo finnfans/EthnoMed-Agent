@@ -15,3 +15,16 @@ data/review_logs/
 *.bak
 *.backup
 *.old
+
+# Allow environment configuration template
+!.env.example
+
+# Private research data
+data/
+research/
+evaluation/results/
+*.dump
+*.faiss
+*.sqlite*
+*.zip
+deepseek_relevance_cache*.json
