@@ -1,0 +1,4 @@
+# Stage 6: previously working Stage 5 API plus Redis/SQLite LangGraph checkpointer.
+-r requirements-api.txt
+redis>=5.0,<7.0
+langgraph-checkpoint-sqlite>=2.0,<3.0

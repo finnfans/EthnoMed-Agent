@@ -1,0 +1,518 @@
+[
+  {
+    "id": "G01",
+    "category": "graph",
+    "question": "请只查询损伤出血有哪些直接 Treat 传统记录，列出药材与民族来源。",
+    "required_tools": [
+      "search_direct_treatment"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": true
+  },
+  {
+    "id": "G02",
+    "category": "graph",
+    "question": "知识图谱里与损伤出血直接关联的民族药材是谁？仅给事实，别做推荐评分。",
+    "required_tools": [
+      "search_direct_treatment"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": true
+  },
+  {
+    "id": "G03",
+    "category": "graph",
+    "question": "请查询图谱中外伤出血对应的直接 Treat 记录及来源。",
+    "required_tools": [
+      "search_direct_treatment"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "G04",
+    "category": "graph",
+    "question": "卷柏在 Neo4j 中有哪些传统病症 Treat 记录？请说明民族来源。",
+    "required_tools": [
+      "get_drug_treat_records"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": true
+  },
+  {
+    "id": "G05",
+    "category": "graph",
+    "question": "垫状卷柏有哪些实际记录的传统病症，不需要论文？",
+    "required_tools": [
+      "get_drug_treat_records"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "G06",
+    "category": "graph",
+    "question": "请查询药材“测试不存在药材XYZ999”是否有图谱 Treat 记录，没有则说明。",
+    "required_tools": [
+      "get_drug_treat_records"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "G07",
+    "category": "graph",
+    "question": "帮我检查 Neo4j 知识图谱中是否存在“损伤出血”病症节点。",
+    "required_tools": [
+      "search_target_nodes"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": true
+  },
+  {
+    "id": "G08",
+    "category": "graph",
+    "question": "请检查图谱中是否有名为“测试虚构病症XYZ999”的病症节点。",
+    "required_tools": [
+      "search_target_nodes"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "run_v15_recommendation"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "V01",
+    "category": "v15",
+    "question": "针对损伤出血，哪些民族药值得优先研究？请运行完整 V15 A/B/C/D 分层评分并给出前5名。",
+    "required_tools": [
+      "run_v15_recommendation"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "V02",
+    "category": "v15",
+    "question": "请给损伤出血目标病症的研究候选排序，列出各层候选数及类内推荐分。",
+    "required_tools": [
+      "run_v15_recommendation"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "V03",
+    "category": "v15",
+    "question": "我不懂算法，请帮我按原 V15 规则筛选损伤出血优先研究药材，解释评分含义。",
+    "required_tools": [
+      "run_v15_recommendation"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "V04",
+    "category": "v15",
+    "question": "请对创伤出血运行完整 A/B/C/D 民族药候选评分，说明推荐优先级和证据。",
+    "required_tools": [
+      "run_v15_recommendation"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "V05",
+    "category": "v15",
+    "question": "请对外伤出血给出 V15 候选分层与前五名研究药材的类内推荐分。",
+    "required_tools": [
+      "run_v15_recommendation"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "P01",
+    "category": "paper",
+    "question": "请核对卷柏的拉丁学名并精准检索它与止血、损伤出血有关的真实论文，注明检索及入库状态。",
+    "required_tools": [
+      "research_herb_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "P02",
+    "category": "paper",
+    "question": "找卷柏的英文科研论文并核对物种，不要用别的伤口愈合植物代替，列 DOI。",
+    "required_tools": [
+      "research_herb_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "P03",
+    "category": "paper",
+    "question": "请检索 Selaginella tamariscina 抗炎研究论文，核对物种并区分摘要和全文。",
+    "required_tools": [
+      "research_herb_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "P04",
+    "category": "paper",
+    "question": "请精准检索虚构药材“测试不存在药材XYZ999”的止血研究；无可靠学名或结果就说明，不要编造。",
+    "required_tools": [
+      "research_herb_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "P05",
+    "category": "paper",
+    "question": "请针对垫状卷柏搜集实际涉及该药材物种的论文，不能把卷柏其它物种混成同一药材。",
+    "required_tools": [
+      "research_herb_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "R01",
+    "category": "local_rag",
+    "question": "仅检索本地已入库卷柏论文片段，找与吐血、崩漏、便血有关的摘要证据，列真实DOI。",
+    "required_tools": [
+      "search_indexed_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "research_herb_literature",
+      "search_scientific_papers"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "R02",
+    "category": "local_rag",
+    "question": "请只读本地向量文献库，卷柏相关论文中哪些是止血药效实验？找不到直接证据请说清楚。",
+    "required_tools": [
+      "search_indexed_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "research_herb_literature",
+      "search_scientific_papers"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "R03",
+    "category": "local_rag",
+    "question": "只使用已入库的卷柏文献，说明哪些属于抗炎研究，哪些属于传统用途记载，并展示摘要来源。",
+    "required_tools": [
+      "search_indexed_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "research_herb_literature",
+      "search_scientific_papers"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "R04",
+    "category": "local_rag",
+    "question": "从本地 FAISS 找卷柏皮肤光损伤相关论文段落；不要联网重复检索。",
+    "required_tools": [
+      "search_indexed_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "research_herb_literature",
+      "search_scientific_papers"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "R05",
+    "category": "local_rag",
+    "question": "只从本地已存论文查询“测试不存在药材XYZ999”的止血证据，找不到请如实说明。",
+    "required_tools": [
+      "search_indexed_literature"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [
+      "research_herb_literature",
+      "search_scientific_papers"
+    ],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "C01",
+    "category": "fusion_review",
+    "question": "请综合卷柏的传统 Treat 记录与本地已入库论文摘要，生成关于损伤出血的科研解释报告，并进入人工审核。",
+    "required_tools": [],
+    "required_any_groups": [
+      [
+        "get_drug_treat_records",
+        "search_direct_treatment"
+      ],
+      [
+        "search_indexed_literature",
+        "research_herb_literature"
+      ]
+    ],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "C02",
+    "category": "fusion_review",
+    "question": "研究人员想了解卷柏用于创伤出血的传统依据与现有论文证据，请同时查图谱和本地RAG，生成待审报告。",
+    "required_tools": [],
+    "required_any_groups": [
+      [
+        "get_drug_treat_records",
+        "search_direct_treatment"
+      ],
+      [
+        "search_indexed_literature",
+        "research_herb_literature"
+      ]
+    ],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "C03",
+    "category": "fusion_review",
+    "question": "请对卷柏和损伤出血生成证据融合报告，明确分开“传统用途记载”和“有直接止血实验支持”，提交人审。",
+    "required_tools": [],
+    "required_any_groups": [
+      [
+        "get_drug_treat_records",
+        "search_direct_treatment"
+      ],
+      [
+        "search_indexed_literature",
+        "research_herb_literature"
+      ]
+    ],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "C04",
+    "category": "fusion_review",
+    "question": "为卷柏整理民族来源、相关论文DOI与实验终点，写成研究解释报告并待审核，不要下临床结论。",
+    "required_tools": [],
+    "required_any_groups": [
+      [
+        "get_drug_treat_records",
+        "search_direct_treatment"
+      ],
+      [
+        "search_indexed_literature",
+        "research_herb_literature"
+      ]
+    ],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "C05",
+    "category": "fusion_review",
+    "question": "请分别调用图谱事实与本地文献证据，对卷柏损伤出血研究做完整证据审查，报告送人工审核。",
+    "required_tools": [],
+    "required_any_groups": [
+      [
+        "get_drug_treat_records",
+        "search_direct_treatment"
+      ],
+      [
+        "search_indexed_literature",
+        "research_herb_literature"
+      ]
+    ],
+    "forbidden_tools": [],
+    "expected_status": [
+      "pending_review"
+    ],
+    "costly": false,
+    "smoke": false
+  },
+  {
+    "id": "B01",
+    "category": "background",
+    "question": "请查询伤口愈合药用植物的背景学术论文，明确这不是卷柏止血直接证据。",
+    "required_tools": [
+      "search_scientific_papers"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": true,
+    "smoke": false
+  },
+  {
+    "id": "B02",
+    "category": "background",
+    "question": "请检索泛主题 medicinal plants wound healing 的 Europe PMC 文献，给出处而不要自动入库。",
+    "required_tools": [
+      "search_scientific_papers"
+    ],
+    "required_any_groups": [],
+    "forbidden_tools": [],
+    "expected_status": [
+      "completed"
+    ],
+    "costly": true,
+    "smoke": false
+  }
+]

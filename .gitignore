@@ -1,0 +1,17 @@
+# 沿用阶段4忽略项；增加 API 机密/本地任务输出
+.env
+.env.*
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.log
+*.sqlite
+.pytest_cache/
+deepseek_relevance_cache_v13.json
+data/literature_db/
+data/review_logs/
+
+# Backup files
+*.bak
+*.backup
+*.old

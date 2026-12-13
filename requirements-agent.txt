@@ -1,0 +1,10 @@
+-r requirements.txt
+# 沿用阶段3A LangGraph/DeepSeek 依赖，附加本地文献向量检索
+langchain-core>=0.3,<1.0
+langchain-openai>=0.3,<1.0
+langgraph>=0.3,<1.0
+requests>=2.31,<3.0
+defusedxml>=0.7,<1.0
+numpy>=1.24,<2.0
+faiss-cpu>=1.8,<1.10
+sentence-transformers>=2.7,<3.2
